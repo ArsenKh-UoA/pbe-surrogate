@@ -1,0 +1,32 @@
+[project]
+name = "pbe-surrogate"
+version = "0.1.0"
+description = "Finite-volume population balance solver and neural surrogate for batch crystallization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Arsen Khachirov" }]
+keywords = ["crystallization", "population-balance", "surrogate-model", "scientific-machine-learning"]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+ml = ["torch>=2.2"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Repository = "https://github.com/ArsenKh-UoA/pbe-surrogate"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

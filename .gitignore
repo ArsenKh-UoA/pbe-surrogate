@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Generated data and trained models (regenerate with the commands in README)
+/data/
+/artifacts/
+
+# Keep the committed figures; ignore other local plots
+docs/*.png
+!docs/solver_validation.png
+!docs/four_cases.png
+!docs/surrogate_vs_solver.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
