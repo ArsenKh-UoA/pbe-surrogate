@@ -56,8 +56,7 @@ trusted as a data generator:
 
 ![Solver validation](docs/solver_validation.png)
 
-The port was also diffed against the original MATLAB
-([ArsenKh-UoA/Enantioseparation](https://github.com/ArsenKh-UoA/Enantioseparation)).
+The port was also diffed against the original MATLAB simulation.
 That comparison found one genuine correction and confirmed three deliberate
 simplifications:
 
